@@ -73,9 +73,10 @@
 		<dc:source>https://archives.yale.edu/repositories/11/digital_objects/211477</dc:source>
 		<!-- Gertrude Stein (page 159) -->
 		<dc:source>https://digitalcommons.whitworth.edu/transatlantic/1/</dc:source>
-		<!-- Upcoming for this collection - 1931 -->
-		<!-- The Widow’s Jazz, Lady Laura in Bohemia -->
-		<!--<dc:source>https://hdl.handle.net/2027/mdp.39015056068755</dc:source>-->
+		<!-- The Widow’s Jazz (page 68) -->
+		<dc:source>https://archive.org/details/pagany_april-june-1931_2_2</dc:source>
+		<!-- Lady Laura in Bohemia (page 125) -->
+		<dc:source>https://archive.org/details/pagany_july-september-1931_2_3</dc:source>
 		<meta property="schema:wordCount">15377</meta>
 		<meta property="schema:educationalLevel">42.45</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
