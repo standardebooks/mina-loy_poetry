@@ -31,9 +31,9 @@
 		<dc:title id="title">Poetry</dc:title>
 		<meta property="file-as" refines="#title">Poetry</meta>
 		<dc:subject id="subject-1">Women poets, American</dc:subject>
-		<dc:subject id="subject-2">Modernism (Literature)</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh86005156</meta>
+		<dc:subject id="subject-2">Modernism (Literature)</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85086446</meta>
 		<meta property="schema:genre">Poetry</meta>
